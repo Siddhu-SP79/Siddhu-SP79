@@ -71,6 +71,9 @@ To master scalable backend architectures and modern full-stack web patterns, bri
   <a href="https://github.com/Siddhu-SP79" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.hackerrank.com/profile/siddhu4285" target="_blank">
+  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
+</a>
 </p>
 
 ---
