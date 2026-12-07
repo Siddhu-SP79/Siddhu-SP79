@@ -34,7 +34,7 @@ I am a software developer focused on building scalable backend architectures, ro
 
 ### 📦 Featured Projects
 
-*   🤖 **EduGateBot: Smart Access Control**
+*   🤖 **GateSphere: Cloud-Native Secure Content Access & DevSecOps Automation Platform**
     *   *Stack:* Python, Flask, MySQL, Docker, Telegram API
     *   *Features:* Built a secure content delivery platform using automated token verification with a strict 24-hour access expiry mechanism.
 *   🏨 **Hotel & Bar POS Management System**
